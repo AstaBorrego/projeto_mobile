@@ -4,7 +4,7 @@
     "slug": "AppViaCEP",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/cep.png",
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true
@@ -12,13 +12,19 @@
     "android": {
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
+        "foregroundImage": "./assets/cep.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+      },
+      "package": "com.astarote.AppViaCEP"
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/cep.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "44fd6ea6-27ba-4011-959a-aae73753a5db"
+      }
     }
   }
 }
